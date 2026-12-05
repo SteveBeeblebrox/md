@@ -1,6 +1,5 @@
 # (c) Trin Wasinger 2021-2026
 # Load using exec(__import__('requests').get('https://raw.githubusercontent.com/SteveBeeblebrox/md/refs/heads/dev/md').text)
-%reset -f
 @lambda _:_()
 def md():
     import IPython, ast, regex, argparse
